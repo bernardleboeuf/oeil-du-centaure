@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:32:11.556Z",
-  "juridictionsOk": 84,
-  "count": 73,
+  "generatedAt": "2026-12-12T11:49:59.309Z",
+  "juridictionsOk": 83,
+  "count": 70,
   "items": [
-    {
-      "titre": "Ouverture à la concurrence des TER : l'ART enjoint à SNCF Voyageurs de transmettre les données nécessaires à la région Auvergne-Rhône-Alpes",
-      "lien": "https://www.autorite-transports.fr/communiques/ouverture-a-la-concurrence-des-ter-lart-enjoint-a-sncf-voyageurs-de-transmettre-les-donnees-necessaires-a-la-preparation-de-ses-appels-doffres-a-la-region-auvergne-rhone-alpes/",
-      "date": "2026-12-08T17:00:41.000Z",
-      "source": "ART — transports",
-      "srcType": "AAI",
-      "resume": "Paris, le 8 décembre 2026 Ouverture à la concurrence des TER : l’ART enjoint à SNCF Voyageurs de transmettre les données [ ] The post Ouverture à la concurrence des TER : l’ART enjoint à SNCF Voyageurs de transmettre les données nécessaires",
-      "chapo": "L'ART oblige SNCF à communiquer les données nécessaires à la préparation des appels d'offres pour l'ouverture à la concurrence des TER régionaux.",
-      "comp": "dpa",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "collectivite",
-        "etat"
-      ],
-      "secteurs": [
-        "transport"
-      ]
-    },
     {
       "titre": "Commande publique : les seuils européens de procédure formalisée pour les marchés de défense et de sécurité changent au 1er janvier 2027",
       "lien": "https://www.economie.gouv.fr/daj/commande-publique-les-seuils-europeens-de-procedure-formalisee-pour-les-marches-de-defense-et-de-securite-changent-au-1er-janvier-2027",
@@ -29,7 +10,7 @@
       "source": "DAJ Bercy — commande publique",
       "srcType": "DAJ",
       "resume": "La directive (UE) 2026/2383 du 21 octobre 2026 modifiant les directives 2009/43/CE et 2009/81/CE en ce qui concerne la simplification des transferts intra-UE de produits liés à la défense et la simplification des marchés publics dans les do",
-      "chapo": "Modification des seuils de procédure formalisée en matière de marchés publics de défense et sécurité à compter du 1er janvier 2027.",
+      "chapo": "La directive UE 2026/2383 modifie les seuils de procédure formalisée applicables aux marchés publics de défense et de sécurité à partir du 1er janvier 2027.",
       "comp": "dpa",
       "impact": 2,
       "keep": true,
@@ -37,62 +18,41 @@
         "etat",
         "commune"
       ],
-      "secteurs": [
-        "regalien"
-      ]
+      "secteurs": []
     },
     {
-      "titre": "Marchés publics : le Conseil d'État exclut la qualification de marché public pour un appel à projets d'innovation financé par subvention",
+      "titre": "Marchés publics : le Conseil d'État exclut la qualification de marché public pour un appel à projets d'innovation financé par une subvention",
       "lien": "https://www.economie.gouv.fr/daj/marches-publics-le-conseil-detat-exclut-la-qualification-de-marche-public-pour-un-appel-projets-dinnovation-finance-par-une-subvention",
       "date": "2026-12-04T15:07:19.000Z",
       "source": "DAJ Bercy — commande publique",
       "srcType": "DAJ",
       "resume": "Dans une décision du 29 octobre 2026, le Conseil d’État a estimé qu’un appel à projets d’innovation relève du régime des subventions et non de la commande publique dès lors que les candidats définissent eux-mêmes leurs projets sans répondre",
-      "chapo": "Le Conseil d'État juge qu'un appel à projets d'innovation financé par subvention n'est pas un marché public au sens des règles de commande publique.",
-      "comp": "dpa",
-      "impact": 3,
-      "keep": true,
-      "profils": [
-        "commune",
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Marchés publics : le Conseil d'État juge que des simulations tarifaires non étayées ne justifient pas le rejet d'une offre anormalement basse",
-      "lien": "https://www.economie.gouv.fr/daj/marches-publics-le-conseil-detat-juge-que-des-simulations-tarifaires-non-etayees-ne-suffisent-pas-justifier-le-rejet-dune-offre-anormalement",
-      "date": "2026-12-04T14:45:50.000Z",
-      "source": "DAJ Bercy — commande publique",
-      "srcType": "DAJ",
-      "resume": "Dans une décision du 9 octobre 2026, le Conseil d’État a considéré que la seule comparaison arithmétique issue de détails quantitatifs estimatifs masqués dont les bases de calcul ne sont pas démontrées ne permet pas d’écarter une offre comm",
-      "chapo": "Le Conseil d'État exige une démonstration concrète pour rejeter une offre anormalement basse, au-delà de simples comparaisons arithmétiques.",
-      "comp": "dpa",
-      "impact": 3,
-      "keep": true,
-      "profils": [
-        "commune",
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Marché de la complémentaire santé des salariés des caisses nationales de sécurité sociale : le juge des référés rejette les requêtes des candidats",
-      "lien": "http://montreuil.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/marche-de-la-complementaire-sante-des-salaries-des-caisses-nationales-de-securite-sociale-le-juge-des-referes-rejette-les-requetes-des-candidats",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "TA de Montreuil",
-      "srcType": "TA",
-      "resume": "",
-      "chapo": "Le tribunal des référés rejette les contestations contre l'attribution du marché public de complémentaire santé pour les caisses de sécurité sociale.",
+      "chapo": "Le Conseil d'État juge qu'un appel à projets d'innovation financé par subvention ne constitue pas un marché public au sens du code de la commande publique.",
       "comp": "dpa",
       "impact": 2,
       "keep": true,
       "profils": [
         "etat",
-        "sante"
+        "commune"
       ],
-      "secteurs": [
-        "sante"
-      ]
+      "secteurs": []
+    },
+    {
+      "titre": "Marchés publics : le Conseil d'État juge que des simulations tarifaires non étayées ne suffisent pas à justifier le rejet d'une offre anormalement basse",
+      "lien": "https://www.economie.gouv.fr/daj/marches-publics-le-conseil-detat-juge-que-des-simulations-tarifaires-non-etayees-ne-suffisent-pas-justifier-le-rejet-dune-offre-anormalement",
+      "date": "2026-12-04T14:45:50.000Z",
+      "source": "DAJ Bercy — commande publique",
+      "srcType": "DAJ",
+      "resume": "Dans une décision du 9 octobre 2026, le Conseil d’État a considéré que la seule comparaison arithmétique issue de détails quantitatifs estimatifs masqués dont les bases de calcul ne sont pas démontrées ne permet pas d’écarter une offre comm",
+      "chapo": "Le Conseil d'État estime que la comparaison arithmétique seule ne justifie pas le rejet d'une offre anormalement basse sans fondement technique.",
+      "comp": "dpa",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat",
+        "commune"
+      ],
+      "secteurs": []
     },
     {
       "titre": "Lycée Averroès : la résiliation du contrat avec l'État n'est pas suspendue",
@@ -101,32 +61,32 @@
       "source": "TA de Lille",
       "srcType": "TA",
       "resume": "",
-      "chapo": "Le tribunal administratif de Lille refuse de suspendre la résiliation du contrat de delegation entre l'État et un établissement d'enseignement privé.",
+      "chapo": "Le tribunal administratif de Lille refuse de suspendre la résiliation du contrat de délégation de service public entre l'État et le lycée Averroès.",
       "comp": "dpa",
       "impact": 2,
       "keep": true,
       "profils": [
-        "etat"
+        "etat",
+        "commune"
       ],
       "secteurs": []
     },
     {
-      "titre": "Projet de contrat de régulation économique d'ADP 2027-2034 : l'ART rend un avis favorable assorti de cinq réserves",
-      "lien": "https://www.autorite-transports.fr/communiques/projet-de-contrat-de-regulation-economique-dadp-2027-2034-lart-rend-un-avis-favorable-assorti-de-cinq-reserves/",
-      "date": "2026-11-18T18:00:03.000Z",
-      "source": "ART — transports",
-      "srcType": "AAI",
-      "resume": "Paris, le 18 novembre 2026 L’Autorité de régulation des transports (ART) a rendu un avis conforme favorable assorti de cinq [ ] The post Projet de contrat de régulation économique d’ADP 2027-2034 : l’ART rend un avis favorable assorti de ci",
-      "chapo": "L'Autorité de régulation des transports approuve le contrat de régulation d'Aéroports de Paris pour 2027-2034 sous conditions.",
+      "titre": "Le tribunal annule trois délibérations du conseil régional d'Île-de-France subventionnant le « bouclier de sécurité »",
+      "lien": "http://montreuil.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/le-tribunal-annule-trois-deliberations-du-conseil-regional-d-ile-de-france-subventionnant-le-bouclier-de-securite",
+      "date": "2026-11-18T00:00:00.000Z",
+      "source": "TA de Montreuil",
+      "srcType": "TA",
+      "resume": "",
+      "chapo": "Le tribunal administratif de Montreuil annule les délibérations d'allocation de subventions publiques du conseil régional d'Île-de-France.",
       "comp": "dpa",
       "impact": 2,
       "keep": true,
       "profils": [
-        "etat"
+        "etat",
+        "departement"
       ],
-      "secteurs": [
-        "transport"
-      ]
+      "secteurs": []
     },
     {
       "titre": "Mise à jour du guide des marchés publics d'assurance des collectivités territoriales et de leurs groupements",
@@ -135,7 +95,7 @@
       "source": "DAJ Bercy — commande publique",
       "srcType": "DAJ",
       "resume": "Destiné aux collectivités territoriales et aux professionnels de l’assurance, le guide des marchés publics d’assurance des collectivités territoriales et de leurs groupements vient d’être actualisé. Cette nouvelle édition intègre les évolut",
-      "chapo": "La DAJ publie une version actualisée du guide pratique encadrant la passation des marchés d'assurance par les collectivités territoriales et leurs établissements.",
+      "chapo": "Publication par la DAJ Bercy d'un guide actualisé sur la passation des marchés publics d'assurance pour collectivités.",
       "comp": "dpa",
       "impact": 2,
       "keep": true,
@@ -147,23 +107,73 @@
       "secteurs": []
     },
     {
-      "titre": "Augmentation du seuil des aides de minimis pour le secteur de l'agriculture",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A17933?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
+      "titre": "Un nouveau système de protection européen pour les indications géographiques protégées (IGP)",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18786?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
       "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "p Dans un nouveau règlement, la Commission européenne porte à 50 000 € (contre 20 000 € auparavant) le plafond des aides de minimis par entreprise dans le secteur de l'agriculture. /p",
-      "chapo": "La Commission européenne porte à 50 000 € le plafond des aides de minimis agricoles, contre 20 000 € auparavant.",
+      "resume": "p En vigueur depuis le 1er décembre 2025, une nouvelle procédure permet d’enregistrer au niveau européen les indications géographiques protégées pour les produits artisanaux et industriels. /p",
+      "chapo": "Nouvelle procédure d'enregistrement européen des indications géographiques protégées en vigueur depuis le 1er décembre 2025.",
       "comp": "dpe",
       "impact": 2,
       "keep": true,
       "profils": [
-        "etat",
         "entreprise"
       ],
       "secteurs": [
         "agriculture"
       ]
+    },
+    {
+      "titre": "Entrepreneur individuel : la résidence principale peut-elle être vendue en cas de liquidation judiciaire ?",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18758?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
+      "source": "Service-public — actualités pro",
+      "srcType": "VP",
+      "resume": "p Dans un avis du 10 décembre 2025, la Cour de cassation s’est prononcée sur la possibilité de vendre la résidence principale d’un entrepreneur individuel placé en liquidation judiciaire. La situation concernait l’ouverture d’une liquidatio",
+      "chapo": "La Cour de cassation précise les règles de saisie de la résidence principale d'un entrepreneur en liquidation judiciaire.",
+      "comp": "dpe",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "entreprise"
+      ],
+      "secteurs": []
+    },
+    {
+      "titre": "Consultez votre futur code APE dès à présent !",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18780?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
+      "source": "Service-public — actualités pro",
+      "srcType": "VP",
+      "resume": "p À partir du 1 sup er /sup janvier 2027, les entreprises inscrites au répertoire Sirene disposeront d’un nouveau code APE (Activité Principale Exercée). Elles peuvent déjà connaître le code qui leur sera attribué en se connectant au site s",
+      "chapo": "À partir du 1er janvier 2027, les entreprises Sirene recevront un nouveau code activité principal (APE).",
+      "comp": "dpe",
+      "impact": 1,
+      "keep": true,
+      "profils": [
+        "entreprise"
+      ],
+      "secteurs": []
+    },
+    {
+      "titre": "Projet de loi de finances pour 2027",
+      "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
+      "date": "2026-12-10T23:00:00.000Z",
+      "source": "Vie-publique — lois",
+      "srcType": "VP",
+      "resume": "",
+      "chapo": "Le projet de loi de finances pour 2027 définit les ressources et dépenses budgétaires de l'État français.",
+      "comp": "dpe",
+      "impact": 3,
+      "keep": true,
+      "profils": [
+        "etat",
+        "commune",
+        "departement",
+        "sante"
+      ],
+      "secteurs": []
     },
     {
       "titre": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France",
@@ -172,44 +182,9 @@
       "source": "Vie-publique — lois",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Proposition de loi pour la nationalisation d'ArcelorMittal France, visant à protéger la souveraineté industrielle et l'emploi sidérurgique français.",
+      "chapo": "Une proposition de loi envisage la nationalisation d'ArcelorMittal France pour des raisons de souveraineté industrielle et économique.",
       "comp": "dpe",
       "impact": 3,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Arrêts de la Cour : C-496/23 P Meta Platforms Ireland/Commission (Marketplace Facebook) et C-497/23 P Meta Platforms Ireland/Commission",
-      "lien": "https://curia.europa.eu/site/jcms/p1_1000090553",
-      "date": "2026-12-10T08:44:28.000Z",
-      "source": "Cour de justice de l'UE",
-      "srcType": "CJUE",
-      "resume": "div class=' ' C-496/23 P Meta Platforms Ireland/Commission (Facebook Marketplace) et C-497/23 P Meta Platforms Ireland/Commission (Facebook Data) br/ Concurrence br/ div class= p Concurrence : la Cour confirme la légalité des demandes de re",
-      "chapo": "La Cour de justice statue sur les pourvois de Meta concernant les décisions antitrust de la Commission relatives à la Marketplace Facebook.",
-      "comp": "dpe",
-      "impact": 3,
-      "keep": true,
-      "profils": [
-        "etat",
-        "entreprise"
-      ],
-      "secteurs": [
-        "numerique"
-      ]
-    },
-    {
-      "titre": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
-      "lien": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&amp;egn-name=informer_rss_actualites",
-      "date": "2026-12-10T23:00:00.000Z",
-      "source": "Vie-publique — actualités",
-      "srcType": "VP",
-      "resume": "",
-      "chapo": "La Cour des comptes propose des évolutions du Livret de développement durable et solidaire (LDDS) en matière de financement et de politique de taux.",
-      "comp": "dpe",
-      "impact": 2,
       "keep": true,
       "profils": [
         "etat"
@@ -223,7 +198,7 @@
       "source": "Vie-publique — lois",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Proposition législative destinée à soutenir et renforcer le secteur audiovisuel français par des mesures d'aide et d'accompagnement.",
+      "chapo": "Une proposition de loi renforce les mesures de soutien à la filière cinématographique française et à ses entreprises.",
       "comp": "dpe",
       "impact": 2,
       "keep": true,
@@ -235,13 +210,13 @@
       ]
     },
     {
-      "titre": "La Commission accueille l'accord des États membres pour protéger la santé publique par un cadre de fiscalité du tabac modernisé",
+      "titre": "La Commission accueille l'accord des États membres sur une fiscalité du tabac modernisée pour protéger la santé publique",
       "lien": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
       "date": "2026-12-10T23:00:00.000Z",
       "source": "Commission UE — Fiscalité & douanes",
       "srcType": "DG",
       "resume": "p The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive. /p",
-      "chapo": "Les ministres européens s'accordent sur un nouveau cadre fiscal du tabac visant à renforcer la protection sanitaire et harmoniser la fiscalité indirecte.",
+      "chapo": "Les États membres de l'UE s'accordent sur une réforme modernisée de la fiscalité du tabac, avec renforcement de la santé publique.",
       "comp": "dpe",
       "impact": 2,
       "keep": true,
@@ -251,13 +226,13 @@
       "secteurs": []
     },
     {
-      "titre": "La Commission accueille l'accord du Conseil sur la refonte de la Directive coopération administrative (DAC)",
+      "titre": "La Commission accueille l'accord du Conseil sur la refonte de la directive sur la coopération administrative (DAC)",
       "lien": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
       "date": "2026-12-10T23:00:00.000Z",
       "source": "Commission UE — Fiscalité & douanes",
       "srcType": "DG",
       "resume": "p The Commission welcomes the general approach reached by the ECOFIN Council ;on ;11 December 2026 on the recast of the Directive on Administrative Cooperation (DAC). /p",
-      "chapo": "Le Conseil ECOFIN parvient à un accord sur la modernisation des règles d'échange d'informations fiscales entre États membres de l'UE.",
+      "chapo": "Le Conseil approuve la refonte de la directive sur la coopération administrative en matière fiscale et douanière entre États membres.",
       "comp": "dpe",
       "impact": 2,
       "keep": true,
@@ -267,13 +242,32 @@
       "secteurs": []
     },
     {
-      "titre": "Arrêts de la Cour : C-237/24 P Royaume-Uni/Commission et C-896/24 P Hongrie/Commission (notion d'« agriculteur actif »)",
+      "titre": "Arrêts de la Cour : C-496/23 P Meta Platforms Ireland/Commission (Facebook Marketplace) et C-497/23 P",
+      "lien": "https://curia.europa.eu/site/jcms/p1_1000090553",
+      "date": "2026-12-10T08:44:28.000Z",
+      "source": "Cour de justice de l'UE",
+      "srcType": "CJUE",
+      "resume": "div class=' ' C-496/23 P Meta Platforms Ireland/Commission (Facebook Marketplace) et C-497/23 P Meta Platforms Ireland/Commission (Facebook Data) br/ Concurrence br/ div class= p Concurrence : la Cour confirme la légalité des demandes de re",
+      "chapo": "La Cour de justice de l'UE se prononce sur les pourvois de Meta concernant Facebook Marketplace et les pratiques concurrentielles de l'entreprise.",
+      "comp": "dpe",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat",
+        "entreprise"
+      ],
+      "secteurs": [
+        "numerique"
+      ]
+    },
+    {
+      "titre": "Arrêts de la Cour : C-237/24 P Royaume-Uni/Commission et C-896/24 P Hongrie/Commission (Notion d'« agriculteur actif »)",
       "lien": "https://curia.europa.eu/site/jcms/p1_1000090554",
       "date": "2026-12-10T08:44:28.000Z",
       "source": "Cour de justice de l'UE",
       "srcType": "CJUE",
       "resume": "div class=' ' C-237/24 P Royaume-Uni/Commission et C-896/24 P Hongrie/Commission (Notion d’« agriculteur actif ») br/ Agriculture br/ div class= p Politique agricole commune : la Cour de justice annule, intégralement ou partiellement, deux ",
-      "chapo": "La Cour de justice tranche les pourvois du Royaume-Uni et de la Hongrie sur la définition de l'agriculteur actif en matière de politique agricole commune.",
+      "chapo": "La Cour de justice de l'UE tranche sur la définition de l'« agriculteur actif » en réponse aux recours du Royaume-Uni et de la Hongrie.",
       "comp": "dpe",
       "impact": 2,
       "keep": true,
@@ -285,54 +279,38 @@
       ]
     },
     {
-      "titre": "« Mamans solos » : un allègement fiscal au titre des pensions alimentaires reçues",
-      "lien": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/mamans-solos-un-allegement-fiscal-au-titre-des-pensions-alimentaires-recues.html",
-      "date": "2026-12-10T08:26:33.000Z",
-      "source": "Sénat — communiqués",
-      "srcType": "SENAT",
-      "resume": "Communiqué de presse du 10/12/2026",
-      "chapo": "Annonce d'une mesure fiscale d'allègement pour les mères isolées au titre des pensions alimentaires reçues.",
-      "comp": "dpe",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Projet de loi de finances pour 2027",
-      "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
-      "date": "2026-12-09T23:00:00.000Z",
-      "source": "Vie-publique — lois",
+      "titre": "Déploiement de la fibre optique : où en est-on ?",
+      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A16645?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
+      "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "",
-      "chapo": "Projet de loi de finances pour 2027 définissant le budget de l'État et les régimes fiscaux pour l'exercice fiscal 2027.",
-      "comp": "dpe",
-      "impact": 3,
+      "resume": "p L'arrêt progressif de l'ADSL est mis en œuvre depuis le 31 janvier 2025. Le réseau cuivre historique sur lequel s'appuie la technologie, qui fournit le téléphone, internet et la télévision, disparaît progressivement au profit de la fibre ",
+      "chapo": "Arrêt progressif de l'ADSL depuis le 31 janvier 2025 et poursuite du déploiement de la fibre optique.",
+      "comp": "urb",
+      "impact": 2,
       "keep": true,
       "profils": [
         "etat",
         "commune",
-        "departement"
+        "entreprise"
       ],
-      "secteurs": []
+      "secteurs": [
+        "numerique"
+      ]
     },
     {
-      "titre": "Projet d'arrêté portant modification des programmes de Location sociale de voitures électriques et Advenir dans le cadre du dispositif des certificats d'économies d'énergie",
+      "titre": "Projet d'arrêté portant modification des programmes de location sociale de voitures électriques et Advenir",
       "lien": "https://www.vie-publique.fr/consultations/305743-projet-arrete-location-sociale-de-voitures-electriques-et-advenir",
       "date": "2026-12-11T11:00:00.000Z",
       "source": "Vie-publique — débats & consultations",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Consultation publique sur la modification des programmes CEE de location sociale de véhicules électriques et de recharge (Advenir).",
+      "chapo": "Consultation sur la modification des programmes de location sociale de véhicules électriques et de recharge (CEE).",
       "comp": "urb",
       "impact": 2,
       "keep": true,
       "profils": [
-        "commune",
-        "etat",
-        "entreprise"
+        "etat"
       ],
       "secteurs": [
         "energie",
@@ -346,7 +324,7 @@
       "source": "Vie-publique — débats & consultations",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Consultation sur le régime d'installation de bâches publicitaires sur les immeubles d'architecture contemporaine remarquable protégés.",
+      "chapo": "Consultation sur les règles d'installation de publicités sur les bâtiments classés en architecture contemporaine remarquable.",
       "comp": "urb",
       "impact": 2,
       "keep": true,
@@ -359,13 +337,13 @@
       ]
     },
     {
-      "titre": "Des règles plus strictes de l'UE sur la qualité de l'air entrent en vigueur pour réduire la pollution",
+      "titre": "Des règles de qualité de l'air plus strictes entrent en vigueur dans l'UE pour réduire la pollution",
       "lien": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
       "date": "2026-12-10T23:00:00.000Z",
       "source": "Commission UE — Environnement",
       "srcType": "DG",
       "resume": "p The revised Ambient Air Quality Directive has entered into application, setting tougher pollutant limits and expanding citizens' rights to clean air. /p",
-      "chapo": "La Directive révisée sur la qualité de l'air ambiant entre en application avec des seuils polluants renforcés et un champ étendu.",
+      "chapo": "La directive révisée sur la qualité de l'air ambiant entre en application avec des limites de polluants renforcées.",
       "comp": "urb",
       "impact": 3,
       "keep": true,
@@ -378,13 +356,54 @@
       ]
     },
     {
+      "titre": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+      "lien": "https://www.vie-publique.fr/loi/305744-eco-pret-taux-zero-eco-ptz-renovation-energetique-proposition-de-loi?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
+      "date": "2026-12-10T23:00:00.000Z",
+      "source": "Vie-publique — lois",
+      "srcType": "VP",
+      "resume": "",
+      "chapo": "Une proposition de loi facilite le financement de la rénovation énergétique des bâtiments en mobilisant les économies d'énergie réalisées.",
+      "comp": "urb",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "commune",
+        "bailleur",
+        "etat"
+      ],
+      "secteurs": [
+        "energie",
+        "amenagement"
+      ]
+    },
+    {
+      "titre": "La Commission ouvre de nouveaux dépôts EUDR pour aider les entreprises à se préparer",
+      "lien": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
+      "date": "2026-12-10T23:00:00.000Z",
+      "source": "Commission UE — Environnement",
+      "srcType": "DG",
+      "resume": "p The tools will support compliance ; facilitate trade for when the EU Deforestation Regulation (EUDR) enters into application at the end of the year. /p",
+      "chapo": "La Commission met à disposition des outils et dépôts de données pour faciliter la conformité au Règlement sur la déforestation (EUDR).",
+      "comp": "urb",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat",
+        "entreprise"
+      ],
+      "secteurs": [
+        "environnement",
+        "agriculture"
+      ]
+    },
+    {
       "titre": "RENEWFM : 8 projets solaires sélectionnés pour 38,2 millions d'euros en Finlande et Bulgarie",
       "lien": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
       "date": "2026-12-10T23:00:00.000Z",
       "source": "Commission UE — Énergie",
       "srcType": "DG",
       "resume": "p The European Commission has selected 8 solar photovoltaic (PV) projects under the 2026 call of the EU Renewable Energy Financing Mechanism (RENEWFM). /p",
-      "chapo": "La Commission européenne sélectionne 8 projets photovoltaïques sous l'appel 2026 du programme communautaire pour l'énergie renouvelable.",
+      "chapo": "La Commission sélectionne 8 projets solaires photovoltaïques financés dans le cadre du programme de l'UE pour les énergies renouvelables.",
       "comp": "urb",
       "impact": 2,
       "keep": true,
@@ -402,13 +421,13 @@
       "source": "Vie-publique — débats & consultations",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Consultation publique lancée sur la modification des règles de la prime de transition énergétique et de l'arrêté d'application.",
+      "chapo": "Consultation publique sur la modification des décrets et arrêtés régissant la prime de transition énergétique.",
       "comp": "urb",
       "impact": 2,
       "keep": true,
       "profils": [
-        "commune",
-        "etat"
+        "etat",
+        "commune"
       ],
       "secteurs": [
         "energie",
@@ -422,7 +441,7 @@
       "source": "Vie-publique — actualités",
       "srcType": "VP",
       "resume": "",
-      "chapo": "L'État annonce la construction de huit nouveaux réacteurs nucléaires EPR2, décision majeure de politique énergétique et d'aménagement du territoire.",
+      "chapo": "Le Gouvernement annonce le lancement de la construction de huit réacteurs nucléaires EPR2 dans le cadre de la transition énergétique.",
       "comp": "urb",
       "impact": 3,
       "keep": true,
@@ -430,17 +449,18 @@
         "etat"
       ],
       "secteurs": [
-        "energie"
+        "energie",
+        "environnement"
       ]
     },
     {
-      "titre": "La Norvège et l'Islande signent un accord pour rejoindre le dispositif central commun du mécanisme d'ajustement carbone aux frontières (MACF)",
+      "titre": "La Norvège et l'Islande signent un accord pour rejoindre l'arrangement de marché commun du mécanisme d'ajustement carbone aux frontières",
       "lien": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
       "date": "2026-12-09T23:00:00.000Z",
       "source": "Commission UE — Fiscalité & douanes",
       "srcType": "DG",
       "resume": "p On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA). /p",
-      "chapo": "La Norvège et l'Islande adhèrent à la plateforme centrale commune du MACF (mécanisme carbone aux frontières), instrument clé de politique climatique et commerciale.",
+      "chapo": "Accord international élargissant le MACF (mécanisme d'ajustement carbone aux frontières) à la Norvège et l'Islande, avec implications réglementaires pour le commerce carbone.",
       "comp": "urb",
       "impact": 2,
       "keep": true,
@@ -453,89 +473,31 @@
       ]
     },
     {
-      "titre": "La coopération énergétique de la mer du Nord avance sur le déploiement de l'éolien offshore régional",
-      "lien": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
-      "date": "2026-12-09T23:00:00.000Z",
-      "source": "Commission UE — Énergie",
-      "srcType": "DG",
-      "resume": "p The European Commission ;and energy ministers of ;Denmark, Germany, the Netherlands, Belgium, France, Luxembourg, Ireland and Norway met today in the North Seas Energy Cooperation format (NSEC), under the German and Commission 2026 NSEC c",
-      "chapo": "La Commission européenne et les ministres de l'énergie avancent sur la coopération régionale pour l'éolien offshore en mer du Nord.",
-      "comp": "urb",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": [
-        "energie"
-      ]
-    },
-    {
-      "titre": "Projet d'arrêté portant évolutions des fiches d'opérations standardisées relatives au dispositif des certificats d'économie d'énergie",
-      "lien": "https://www.vie-publique.fr/consultations/305694-arrete-portant-evolutions-des-fiches-operations-standardisees-isolation",
-      "date": "2026-12-09T11:00:00.000Z",
-      "source": "Vie-publique — débats & consultations",
+      "titre": "Publiez votre index de l'égalité professionnelle 2025 au 1er mars !",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18025?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
+      "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "",
-      "chapo": "Évolutions réglementaires proposées sur les opérations standardisées du mécanisme des certificats d'économie d'énergie.",
-      "comp": "urb",
+      "resume": "p Depuis 2019, l'index de l'égalité professionnelle entre les femmes et les hommes permet de mesurer les inégalités salariales dans les entreprises d'au moins 50 salariés. Les entreprises concernées doivent calculer et publier cet index cha",
+      "chapo": "Obligation de publication de l'index d'égalité femmes-hommes avant le 1er mars 2025 pour les entreprises.",
+      "comp": "fps",
       "impact": 2,
       "keep": true,
       "profils": [
-        "etat"
-      ],
-      "secteurs": [
-        "energie"
-      ]
-    },
-    {
-      "titre": "L'UE interdit l'exportation de poudre noire de batterie vers les pays non-OCDE",
-      "lien": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
-      "date": "2026-12-08T23:00:00.000Z",
-      "source": "Commission UE — Environnement",
-      "srcType": "DG",
-      "resume": "p The measure follows an update to the EU List of Waste on 5 March 2025, which classified black mass as hazardous waste. /p",
-      "chapo": "Classification de la poudre noire comme déchet dangereux implique l'interdiction d'export vers pays non-OCDE, renforçant la gestion circulaire des déchets de batteries.",
-      "comp": "urb",
-      "impact": 3,
-      "keep": true,
-      "profils": [
+        "entreprise",
         "etat",
-        "entreprise"
-      ],
-      "secteurs": [
-        "environnement"
-      ]
-    },
-    {
-      "titre": "Ce qui change au 1er janvier 2026",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18714?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
-      "source": "Service-public — actualités pro",
-      "srcType": "VP",
-      "resume": "p Modification de la réduction générale des cotisations patronales, revalorisation du Smic, nouveaux seuils de marchés publics, nouveaux taux de versement mobilité... em Entreprendre Service Public /em vous informe des changements ayant lie",
-      "chapo": "Synthèse des modifications au 1er janvier 2026 : réduction générale des cotisations patronales, revalorisation du Smic, seuils de marchés publics.",
-      "comp": "fps",
-      "impact": 3,
-      "keep": true,
-      "profils": [
-        "commune",
-        "departement",
-        "sante",
-        "etat",
-        "entreprise",
-        "bailleur"
+        "commune"
       ],
       "secteurs": []
     },
     {
-      "titre": "Titres-restaurant : augmentation du plafond d'exonération",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A17989?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
+      "titre": "L'absence d'entretien obligatoire conduit-elle à un abondement sur le CPF ?",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18781?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
       "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "p Depuis le 1 sup er /sup janvier 2026, la contribution de l’employeur au financement des titres-restaurant peut être exonérée jusqu’à 7,32 € par titre. /p",
-      "chapo": "Depuis le 1er janvier 2026, le plafond d'exonération de cotisations sociales des titres-restaurant augmente pour les employeurs.",
+      "resume": "p La Cour de cassation s’est prononcée sur l’abondement du compte personnel de formation (CPF) en cas d’absence d’entretien professionnel obligatoire (désormais nommé « entretien de parcours professionnel »). /p",
+      "chapo": "La Cour de cassation précise les conditions d'abondement du compte personnel de formation en cas d'absence d'entretien.",
       "comp": "fps",
       "impact": 2,
       "keep": true,
@@ -546,30 +508,13 @@
       "secteurs": []
     },
     {
-      "titre": "Remboursement des frais de télétravail : quel barème en 2026 ?",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18043?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
+      "titre": "Une nouvelle obligation d'affichage dans les salles de sport",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18276?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
       "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "p Les plafonds relatifs à l'allocation forfaitaire de télétravail ont été mis à jour. Cette allocation, versée par l'employeur au salarié en télétravail, est exonérée de cotisations et de contributions sociales. /p",
-      "chapo": "Les plafonds de l'allocation forfaitaire de télétravail sont révisés en 2026 selon les nouveaux barèmes applicables.",
-      "comp": "fps",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "entreprise",
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Indemnité de frais de repas : relèvement des seuils d'exonération",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A17991?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
-      "source": "Service-public — actualités pro",
-      "srcType": "VP",
-      "resume": "p Le plafond d’exonération de cotisations sociales des indemnités de repas versées aux salariés en mission est revalorisé pour l'année 2026. /p",
-      "chapo": "Le plafond d'exonération des indemnités de repas pour salariés en mission est revalorisé au 1er janvier 2026.",
+      "resume": "p Les établissements d'activités physiques ou sportives (privés ou publics) ont l'obligation d'informer leurs clients des dispositifs de prévention, de signalement et d'accompagnement des victimes (ou des témoins) de violences ou de discrim",
+      "chapo": "Les établissements d'activités physiques et sportives doivent informer leurs clients d'une nouvelle obligation légale.",
       "comp": "fps",
       "impact": 2,
       "keep": true,
@@ -579,32 +524,15 @@
       "secteurs": []
     },
     {
-      "titre": "Réduction générale des cotisations patronales : quels changements au 1er janvier 2026 ?",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18448?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
+      "titre": "Est-il possible d'effectuer plusieurs stages successifs sur un même poste ?",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18777?xtor=RSS-112",
+      "date": "2026-12-12T11:45:56.966Z",
       "source": "Service-public — actualités pro",
       "srcType": "VP",
-      "resume": "p Déjà modifiée en 2025, la réduction générale des cotisations patronales est réformée au 1 sup er /sup janvier 2026. Explications. /p",
-      "chapo": "La réduction générale des cotisations patronales subit une nouvelle réforme au 1er janvier 2026 avec modifications du mécanisme de calcul.",
+      "resume": "p Dans un arrêt du 7 janvier 2026, la Cour de cassation a statué sur la possible requalification en contrat de travail de stages successifs pour un même poste. /p",
+      "chapo": "La Cour de cassation encadre la possibilité de requalification en contrat de travail de stages successifs au même poste.",
       "comp": "fps",
       "impact": 2,
-      "keep": true,
-      "profils": [
-        "entreprise",
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "Quelles sont les précautions à prendre au travail en cas de grand froid ?",
-      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A16982?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
-      "source": "Service-public — actualités pro",
-      "srcType": "VP",
-      "resume": "p En cette période hivernale, em Entreprendre Service Public /em rappelle les précautions que l'employeur doit prendre face au grand froid dans le cadre de son obligation de sécurité au travail. /p",
-      "chapo": "Rappel des obligations de l'employeur en matière de prévention et sécurité au travail lors de conditions climatiques difficiles.",
-      "comp": "fps",
-      "impact": 1,
       "keep": true,
       "profils": [
         "entreprise",
@@ -619,7 +547,7 @@
       "source": "DAJ Bercy — commande publique",
       "srcType": "DAJ",
       "resume": "Dans la perspective de l'échéance de transposition fixée au 2 décembre 2026, une mission interministérielle a remis, le 2 novembre, un rapport formulant 30 recommandations pour adapter le cadre juridique français. Celles-ci portent notammen",
-      "chapo": "Une mission interministérielle remet ses propositions pour transposer la directive sur les travailleurs de plateforme avant décembre 2026.",
+      "chapo": "Une mission interministérielle remet ses propositions pour transposer la directive UE sur les travailleurs de plateforme avant le 2 décembre 2026.",
       "comp": "fps",
       "impact": 2,
       "keep": true,
@@ -631,15 +559,31 @@
       ]
     },
     {
-      "titre": "Guide - Emploi des personnes en situation de handicap et aménagement raisonnable",
+      "titre": "Commission propose 800 000 € du Fonds d'ajustement à la mondialisation pour soutenir des salariés du bois en Finlande",
+      "lien": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-eur800-000-european-globalisation-adjustment-fund-support-over-200-dismissed-2026-12-04_en",
+      "date": "2026-12-03T23:00:00.000Z",
+      "source": "Commission UE — Emploi & social",
+      "srcType": "DG",
+      "resume": "p The European Commission has proposed €800,000 from the EGF to support 217 workers dismissed by six wood products manufacturers in Finland: Metsä Wood, Kurikka Timber, Kaskipuu, Honkarakenne, Fin-Terpuu, and Kumpuniemen Voima. /p",
+      "chapo": "Le Fonds d'ajustement à la mondialisation finance l'accompagnement de 217 salariés licenciés du secteur bois en Finlande.",
+      "comp": "fps",
+      "impact": 1,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
+      "secteurs": []
+    },
+    {
+      "titre": "Guide du Défenseur des droits : emploi des personnes handicapées et aménagement raisonnable",
       "lien": "https://www.defenseurdesdroits.fr/emploi-des-personnes-en-situation-de-handicap-et-amenagement-raisonnable-339",
       "date": "2026-12-03T12:36:49.000Z",
       "source": "Défenseur des droits",
       "srcType": "AAI",
       "resume": "span class=\" --name-title --type-string --label-hidden\" Guide - Emploi des personnes en situation de handicap et aménagement raisonnable /span span class=\" --name-uid --type-entity-reference --label-hidden\" span lang about=\"https://www.defe",
-      "chapo": "Le Défenseur des droits publie un guide pratique sur l'accès à l'emploi et les obligations d'aménagement pour les travailleurs handicapés.",
+      "chapo": "Le Défenseur des droits publie un guide juridique sur l'accès à l'emploi et l'aménagement pour les personnes en situation de handicap.",
       "comp": "fps",
-      "impact": 2,
+      "impact": 1,
       "keep": true,
       "profils": [
         "etat",
@@ -650,13 +594,13 @@
       ]
     },
     {
-      "titre": "Commission européenne appelle au respect du règlement de l'UE sur le travail de plateforme dans tous les États membres",
+      "titre": "La Commission appelle à l'application des règles de l'UE sur le travail de plateforme",
       "lien": "https://employment-social-affairs.ec.europa.eu/news/commission-calls-eu-platform-work-rules-become-reality-across-eu-countries-2026-12-02_en",
       "date": "2026-12-01T23:00:00.000Z",
       "source": "Commission UE — Emploi & social",
       "srcType": "DG",
       "resume": "p The Platform Work Directive will improve working conditions for people working through digital labour platforms and support the sustainable growth of the gig economy in the EU. Today marks the deadline for EU countries to incorporate the ",
-      "chapo": "La Commission demande l'application effective de la directive sur le travail de plateforme pour améliorer les conditions des travailleurs indépendants numériques.",
+      "chapo": "La Commission exhorte les États membres à transposer et appliquer la directive sur le travail de plateforme pour améliorer les conditions des travailleurs.",
       "comp": "fps",
       "impact": 2,
       "keep": true,
@@ -668,13 +612,13 @@
       ]
     },
     {
-      "titre": "Synthèse nationale des notes académiques sur les lycées bloqués et perturbés",
-      "lien": "https://www.vie-publique.fr/rapport/305528-synthese-des-notes-academiques-relatives-aux-lycees-bloques-et-perturbes?egn-publisher=dila_vp&amp;egn-name=informer_rss_rapports",
-      "date": "2026-11-23T23:00:00.000Z",
-      "source": "Vie-publique — rapports",
-      "srcType": "VP",
+      "titre": "Le tribunal administratif de Lille annule une mesure individuelle prise pour les journées de mobilisation des 31 octobre et 1er novembre",
+      "lien": "http://lille.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/le-tribunal-administratif-de-lille-annule-une-mesure-individuelle-prise-pour-les-journees-de-mobilisation-des-31-octobre-et-1er-novembre",
+      "date": "2026-11-18T16:36:32.000Z",
+      "source": "TA de Lille",
+      "srcType": "TA",
       "resume": "",
-      "chapo": "Rapport d'inspection générale analysant l'état des perturbations durables dans les lycées et les mesures correctives.",
+      "chapo": "Annulation d'une décision administrative visant les agents publics lors de journées de mobilisation.",
       "comp": "fps",
       "impact": 2,
       "keep": true,
@@ -684,41 +628,42 @@
       "secteurs": []
     },
     {
-      "titre": "Projet de loi relatif à la protection des enfants",
-      "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
-      "date": "2026-12-09T23:00:00.000Z",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+      "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
+      "date": "2026-12-10T23:00:00.000Z",
       "source": "Vie-publique — lois",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Projet de loi renforçant la protection des enfants, touchant à l'aide sociale à l'enfance, la maltraitance et les droits fondamentaux.",
+      "chapo": "Le projet de loi de financement de la sécurité sociale pour 2027 encadre les dépenses de santé, d'assurance-maladie et d'aide sociale.",
       "comp": "asn",
       "impact": 3,
       "keep": true,
       "profils": [
-        "departement",
-        "sante"
+        "sante",
+        "etat",
+        "departement"
       ],
       "secteurs": [
+        "sante",
         "social"
       ]
     },
     {
-      "titre": "Handicap : vingt ans après l'adoption de la Convention internationale relative aux droits des personnes handicapées, les droits doivent devenir une réalité",
-      "lien": "https://www.defenseurdesdroits.fr/handicap-vingt-ans-apres-ladoption-de-la-convention-internationale-relative-aux-droits-des",
-      "date": "2026-12-03T16:04:14.000Z",
-      "source": "Défenseur des droits",
-      "srcType": "AAI",
-      "resume": "span class=\" --name-title --type-string --label-hidden\" Handicap : vingt ans après l’adoption de la Convention internationale relative aux droits des personnes handicapées, les droits doivent devenir une réalité /span div class=\"tag-term \" ",
-      "chapo": "Le Défenseur des droits appelle à concrétiser les droits des personnes handicapées, deux décennies après la Convention de l'ONU.",
+      "titre": "Marché de la complémentaire santé des salariés des caisses nationales : rejet des requêtes par le juge des référés",
+      "lien": "http://montreuil.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/marche-de-la-complementaire-sante-des-salaries-des-caisses-nationales-de-securite-sociale-le-juge-des-referes-rejette-les-requetes-des-candidats",
+      "date": "2026-12-02T00:00:00.000Z",
+      "source": "TA de Montreuil",
+      "srcType": "TA",
+      "resume": "",
+      "chapo": "Le tribunal administratif de Montreuil rejette les recours des candidats pour l'accès au marché des complémentaires santé de la CNSS.",
       "comp": "asn",
       "impact": 2,
       "keep": true,
       "profils": [
-        "departement",
         "sante"
       ],
       "secteurs": [
-        "social"
+        "sante"
       ]
     },
     {
@@ -728,12 +673,12 @@
       "source": "Vie-publique — rapports",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Rapport de Vie-publique sur les mesures de prévention et de lutte contre la sérophobie et les discriminations liées au VIH.",
+      "chapo": "Rapport sur les mesures de prévention et de lutte contre la sérophobie en France.",
       "comp": "asn",
       "impact": 1,
       "keep": true,
       "profils": [
-        "sante",
+        "etat",
         "departement"
       ],
       "secteurs": [
@@ -747,7 +692,7 @@
       "source": "TA de Grenoble",
       "srcType": "TA",
       "resume": "",
-      "chapo": "Le tribunal administratif de Grenoble rejette le recours d'un EHPAD demandant la suspension de sa fermeture décidée par l'administration.",
+      "chapo": "Le tribunal administratif de Grenoble rejette le recours d'une société d'EHPAD contestant l'arrêté de fermeture administrative.",
       "comp": "asn",
       "impact": 2,
       "keep": true,
@@ -761,13 +706,13 @@
       ]
     },
     {
-      "titre": "Hébergement d'urgence : la ville de Lyon et son CCAS ne peuvent pas obtenir de l'État le remboursement des dépenses qu'ils ont choisi d'engager",
+      "titre": "[TA de Lyon] Hébergement d'urgence : la ville de Lyon et son CCAS ne peuvent pas obtenir de l'État le remboursement des dépenses qu'ils ont choisi d'engager",
       "lien": "http://lyon.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/hebergement-d-urgence-la-ville-de-lyon-et-son-ccas-ne-peuvent-pas-obtenir-de-l-etat-le-remboursement-des-depenses-qu-ils-ont-choisi-d-engager",
       "date": "2026-11-17T11:51:04.000Z",
       "source": "TA de Lyon",
       "srcType": "TA",
       "resume": "",
-      "chapo": "Le TA de Lyon rejette la demande de remboursement par l'État des dépenses d'hébergement d'urgence engagées par Lyon et son CCAS sans mandat préalable.",
+      "chapo": "Le tribunal refuse à une collectivité le remboursement des dépenses d'hébergement d'urgence engagées sans cadre conventionnel préalable avec l'État.",
       "comp": "asn",
       "impact": 2,
       "keep": true,
@@ -780,21 +725,21 @@
       ]
     },
     {
-      "titre": "Démarchage téléphonique : les règles d'affichage des numéros de téléphone évoluent",
-      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18719?xtor=RSS-112",
-      "date": "2026-12-11T11:28:04.724Z",
-      "source": "Service-public — actualités pro",
-      "srcType": "VP",
-      "resume": "p De nombreux auteurs d’appels frauduleux parviennent à usurper aléatoirement des numéros de téléphone, notamment des numéros mobiles de particuliers, pour se faire passer pour une entité de confiance. Depuis le 1 sup er /sup janvier 2026, ",
-      "chapo": "Nouvelles règles pour combattre l'usurpation de numéros de téléphone lors de démarchages frauduleux, impactant l'affichage des numéros.",
-      "comp": "lib",
+      "titre": "Prison de Varces-Grenoble : le juge des référés ordonne 8 mesures pour améliorer les conditions de détention",
+      "lien": "http://grenoble.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/prison-de-varces-grenoble-le-juge-des-referes-ordonne-8-mesures-pour-ameliorer-les-conditions-de-detention",
+      "date": "2026-10-30T11:21:59.000Z",
+      "source": "TA de Grenoble",
+      "srcType": "TA",
+      "resume": "",
+      "chapo": "Le juge des référés du tribunal administratif de Grenoble ordonne des mesures d'amélioration des conditions de détention dans une prison.",
+      "comp": "asn",
       "impact": 2,
       "keep": true,
       "profils": [
-        "entreprise"
+        "etat"
       ],
       "secteurs": [
-        "numerique"
+        "sante"
       ]
     },
     {
@@ -804,16 +749,34 @@
       "source": "Vie-publique — actualités",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Présentation du Pacte européen sur la migration et l'asile entré en vigueur le 12 juin 2026, réformant la politique migratoire européenne.",
+      "chapo": "Le Pacte européen sur la migration et l'asile, entré en vigueur en juin 2026, réforme les régimes d'asile et de retour dans l'UE.",
       "comp": "lib",
       "impact": 3,
       "keep": true,
       "profils": [
-        "etat",
-        "commune"
+        "etat"
       ],
       "secteurs": [
         "regalien"
+      ]
+    },
+    {
+      "titre": "Gestation pour autrui (GPA) : quelles sont les évolutions du droit ?",
+      "lien": "https://www.vie-publique.fr/eclairage/18636-gestation-pour-autrui-gpa-quelles-sont-les-evolutions-du-droit?egn-publisher=dila_vp&amp;egn-name=informer_rss_actualites",
+      "date": "2026-12-10T23:00:00.000Z",
+      "source": "Vie-publique — actualités",
+      "srcType": "VP",
+      "resume": "",
+      "chapo": "Point sur les évolutions du cadre juridique applicable à la gestation pour autrui en France.",
+      "comp": "lib",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat",
+        "departement"
+      ],
+      "secteurs": [
+        "social"
       ]
     },
     {
@@ -823,7 +786,7 @@
       "source": "CEDH — communiqués de presse",
       "srcType": "CEDH",
       "resume": "-",
-      "chapo": "La Cour européenne des droits de l'homme condamne la Croatie pour insuffisance de l'enquête sur les allégations de mauvais traitements.",
+      "chapo": "La Cour européenne des droits de l'homme condamne la Croatie pour insuffisance d'enquête sur des allégations de mauvais traitements.",
       "comp": "lib",
       "impact": 2,
       "keep": true,
@@ -833,15 +796,15 @@
       "secteurs": []
     },
     {
-      "titre": "Décision Slovakia c. Belgium - règlement amiable concernant le décès d'un ressortissant slovaque en garde à vue en Belgique",
+      "titre": "Decision Slovakia v. Belgium - friendly settlement reached concerning death of Slovak national in Belgian police custody",
       "lien": "https://hudoc.echr.coe.int/fre-press?i=003-8723366-12459118",
       "date": "2026-12-10T00:00:00.000Z",
       "source": "CEDH — communiqués de presse",
       "srcType": "CEDH",
       "resume": "-",
-      "chapo": "La CEDH enregistre un règlement amiable entre la Slovaquie et la Belgique sur le décès d'un ressortissant slovaque en détention policière.",
+      "chapo": "La Cour européenne des droits de l'homme annonce un règlement amiable entre la Slovaquie et la Belgique concernant le décès en garde à vue.",
       "comp": "lib",
-      "impact": 2,
+      "impact": 1,
       "keep": true,
       "profils": [
         "etat"
@@ -855,9 +818,9 @@
       "source": "CEDH — communiqués de presse",
       "srcType": "CEDH",
       "resume": "-",
-      "chapo": "La CEDH enregistre un règlement amiable entre la Slovaquie et la Belgique sur le décès d'un ressortissant slovaque en détention policière.",
+      "chapo": "La Cour européenne des droits de l'homme homologue le règlement amiable entre la Slovaquie et la Belgique sur un décès en garde à vue.",
       "comp": "lib",
-      "impact": 2,
+      "impact": 1,
       "keep": true,
       "profils": [
         "etat"
@@ -865,29 +828,13 @@
       "secteurs": []
     },
     {
-      "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
-      "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&amp;egn-name=informer_rss_lois",
-      "date": "2026-12-09T23:00:00.000Z",
-      "source": "Vie-publique — lois",
-      "srcType": "VP",
-      "resume": "",
-      "chapo": "Proposition de loi supprimant le concept légal de devoir conjugal dans la relations matrimoniales, réforme majeure du droit de la famille.",
-      "comp": "lib",
-      "impact": 3,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
-      "titre": "La Commission adopte des directives révisées sur la protection temporaire des personnes déplacées en provenance d'Ukraine",
+      "titre": "Commission européenne : directives révisées sur la protection temporaire des personnes déplacées en provenance d'Ukraine",
       "lien": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en",
       "date": "2026-12-09T23:00:00.000Z",
       "source": "Commission UE — Migration & asile",
       "srcType": "DG",
       "resume": "p On 10 December, the European Commission adopted revised guidelines on temporary protection for the Member States. The guidelines contain a section on the new eligibility criteria for the temporary protection of people displaced from Ukrai",
-      "chapo": "La Commission européenne adopte des directives actualisées sur la protection temporaire des réfugiés ukrainiens dans les États membres.",
+      "chapo": "Adoption de directives UE révisées encadrant la protection temporaire des réfugiés ukrainiens, avec nouvelles règles pour les États membres.",
       "comp": "lib",
       "impact": 2,
       "keep": true,
@@ -900,31 +847,13 @@
       ]
     },
     {
-      "titre": "Nouveau Système européen d'indexation des antécédents judiciaires : fermeture des lacunes informationnelles entre police dans l'UE",
+      "titre": "Le nouveau Système européen d'indexation des antécédents criminels comble les lacunes informationnelles entre polices de l'UE",
       "lien": "https://home-affairs.ec.europa.eu/news/new-european-police-record-index-system-closes-information-gaps-between-police-across-eu-2026-12-09_en",
       "date": "2026-12-08T23:00:00.000Z",
       "source": "Commission UE — Migration & asile",
       "srcType": "DG",
       "resume": "p On 9 December, the new European Police Record Index System starts operations, allowing law enforcement authorities across the EU to check police records on a suspect or convicted person in one search. ;Operated by Europol, the system will",
-      "chapo": "Le nouveau système EPRIS facilite le partage d'informations sur les antécédents judiciaires entre autorités policières européennes à partir de décembre 2025.",
-      "comp": "lib",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": [
-        "regalien"
-      ]
-    },
-    {
-      "titre": "Réseaux anti-traite : renforcement de la coopération avec le secteur privé pour combattre la traite des êtres humains",
-      "lien": "https://home-affairs.ec.europa.eu/news/anti-trafficking-networks-welcome-renewed-eu-strategy-and-strengthen-cooperation-private-sector-2026-12-09_en",
-      "date": "2026-12-08T23:00:00.000Z",
-      "source": "Commission UE — Migration & asile",
-      "srcType": "DG",
-      "resume": "p On 30 November and 1 December, the European Commission brought together around 150 participants in Brussels for the meetings of the EU Network of National Anti-Trafficking Coordinators and Rapporteurs and the EU Civil Society Platform aga",
-      "chapo": "La Commission européenne renforce la stratégie de lutte contre la traite humaine et coordonne la coopération avec le secteur privé.",
+      "chapo": "Mise en service d'un nouveau système d'indexation des antécédents criminels permettant une meilleure coopération entre autorités policières européennes.",
       "comp": "lib",
       "impact": 2,
       "keep": true,
@@ -942,11 +871,41 @@
       "source": "CEDH — communiqués de presse",
       "srcType": "CEDH",
       "resume": "-",
-      "chapo": "Publication des décisions de la CEDH du 8 décembre 2026 concernant les libertés fondamentales et droits humains.",
+      "chapo": "Publication des arrêts de la CEDH du 8 décembre 2026.",
       "comp": "lib",
       "impact": 1,
       "keep": true,
       "profils": [],
+      "secteurs": []
+    },
+    {
+      "titre": "Arrêts de la Cour européenne des droits de l'homme du 8 décembre 2026",
+      "lien": "https://hudoc.echr.coe.int/fre-press?i=003-8720267-12454183",
+      "date": "2026-12-08T00:00:00.000Z",
+      "source": "CEDH — communiqués de presse",
+      "srcType": "CEDH",
+      "resume": "-",
+      "chapo": "Publication des arrêts de la CEDH du 8 décembre 2026.",
+      "comp": "lib",
+      "impact": 1,
+      "keep": true,
+      "profils": [],
+      "secteurs": []
+    },
+    {
+      "titre": "La Commission européenne décide d'interdire deux nouveaux opioïdes de synthèse nuisibles",
+      "lien": "https://home-affairs.ec.europa.eu/news/commission-decides-ban-two-harmful-new-synthetic-opioids-2026-12-07_en",
+      "date": "2026-12-06T23:00:00.000Z",
+      "source": "Commission UE — Migration & asile",
+      "srcType": "DG",
+      "resume": "p European Commission decided to ban two highly potent synthetic opioids, cychlorphine and spirochlorphine. Both substances are currently available to purchase on Europe’s illicit drug market and pose serious health risks. /p",
+      "chapo": "La Commission européenne interdit les opioïdes de synthèse cychlorphine et spirochlorphine hautement toxiques.",
+      "comp": "lib",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
       "secteurs": []
     },
     {
@@ -956,15 +915,14 @@
       "source": "CNIL — données personnelles",
       "srcType": "AAI",
       "resume": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personn",
-      "chapo": "La CNIL clarifie le champ d'application du RGPD aux décisions automatisées : tri de candidatures, attribution d'aides, orientation d'usagers.",
+      "chapo": "La CNIL précise l'application du RGPD aux décisions automatisées dans les logiciels de tri et allocation d'aides.",
       "comp": "dpi",
       "impact": 2,
       "keep": true,
       "profils": [
+        "etat",
         "commune",
         "departement",
-        "sante",
-        "etat",
         "entreprise"
       ],
       "secteurs": [
@@ -978,7 +936,7 @@
       "source": "Sénat — communiqués",
       "srcType": "SENAT",
       "resume": "Communiqué de presse du 10/12/2026",
-      "chapo": "Un accord en commission mixte paritaire débouche sur un cadre législatif pour transposer les directives européennes de résilience opérationnelle, cybersécurité et résilience des autorités de marché.",
+      "chapo": "Le Sénat et l'Assemblée nationale adoptent un accord de commission mixte paritaire pour transposer les directives européennes de cybersécurité et de résilience digitale.",
       "comp": "dpi",
       "impact": 3,
       "keep": true,
@@ -997,7 +955,7 @@
       "source": "CNIL — données personnelles",
       "srcType": "AAI",
       "resume": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
-      "chapo": "La CNIL notifie à la DGFIP une mise en demeure suite aux violations de données détectées aux services des impôts et du cadastre.",
+      "chapo": "La CNIL adresse une mise en demeure à la DGFIP suite à des violations de données massives affectant les impôts et le cadastre.",
       "comp": "dpi",
       "impact": 2,
       "keep": true,
@@ -1015,87 +973,89 @@
       "source": "Vie-publique — lois",
       "srcType": "VP",
       "resume": "",
-      "chapo": "Projet de loi renforçant la cybersécurité et la résilience des infrastructures critiques, avec implications majeures pour la protection des données et la sécurité numérique.",
+      "chapo": "Projet de loi français renforçant la cybersécurité et la résilience des infrastructures critiques, avec nouveaux cadres normatifs et obligations de sécurité.",
       "comp": "dpi",
       "impact": 3,
       "keep": true,
       "profils": [
         "etat",
-        "commune"
+        "entreprise"
       ],
       "secteurs": [
         "numerique"
       ]
     },
     {
-      "titre": "Arrêt du Tribunal de l'UE dans l'affaire Meta Platforms Ireland/Comité européen de la protection des données",
+      "titre": "Arrêt du Tribunal de l'UE dans l'affaire T-8/24 Meta Platforms Ireland/Comité européen de la protection des données",
       "lien": "https://curia.europa.eu/site/jcms/p1_1000090475",
       "date": "2026-12-09T08:47:58.000Z",
       "source": "Cour de justice de l'UE",
       "srcType": "CJUE",
       "resume": "div class=' ' Meta Platforms Ireland/Comité européen de la protection des données br/ Droit institutionnel br/ div class= p Publicité ciblée sur Facebook et Instagram : le Tribunal confirme la légalité d’une décision du Comité européen de l",
-      "chapo": "Le Tribunal de l'Union statue dans un contentieux mettant en cause Meta Platforms Ireland et le Comité européen de la protection des données.",
-      "comp": "dpi",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "etat",
-        "entreprise"
-      ],
-      "secteurs": [
-        "numerique"
-      ]
-    },
-    {
-      "titre": "CNIL, Inria, PEReN et ANSSI publient PANAME, libraire en source ouverte pour évaluer la confidentialité des modèles d'IA",
-      "lien": "https://www.cnil.fr/fr/paname",
-      "date": "2026-12-08T12:00:00.000Z",
-      "source": "CNIL — données personnelles",
-      "srcType": "AAI",
-      "resume": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 ; ;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisa",
-      "chapo": "Publication d'un outil commun évaluer la conformité RGPD des modèles d'IA, combinant expertise en données personnelles et sécurité informatique.",
-      "comp": "dpi",
-      "impact": 2,
-      "keep": true,
-      "profils": [
-        "etat",
-        "entreprise"
-      ],
-      "secteurs": [
-        "numerique"
-      ]
-    },
-    {
-      "titre": "Commission de contrôle des organismes de gestion des droits d'auteur et des droits voisins - Rapport annuel 2026 - Les organismes de gestion collective face aux enjeux de la révolution numérique",
-      "lien": "https://www.vie-publique.fr/rapport/305647-ccogda-rapport-2026-les-organismes-et-la-revolution-numerique?egn-publisher=dila_vp&amp;egn-name=informer_rss_rapports",
-      "date": "2026-12-02T23:00:00.000Z",
-      "source": "Vie-publique — rapports",
-      "srcType": "VP",
-      "resume": "",
-      "chapo": "Le rapport annuel examine l'adaptation des organismes de gestion collective des droits d'auteur aux transformations numériques et aux nouveaux défis de rémunération.",
-      "comp": "dpi",
-      "impact": 2,
-      "keep": true,
-      "profils": [],
-      "secteurs": [
-        "culture"
-      ]
-    },
-    {
-      "titre": "Droit de communication bancaire et vie privée : les garanties protégeant les contribuables",
-      "lien": "http://versailles.cour-administrative-appel.fr/decisions-de-justice/dernieres-decisions/droit-de-communication-bancaire-et-vie-privee-les-garanties-protegeant-les-contribuables",
-      "date": "2026-12-01T00:00:00.000Z",
-      "source": "CAA de Versailles",
-      "srcType": "CAA",
-      "resume": "",
-      "chapo": "La Cour administrative d'appel de Versailles précise les garanties de droit de communication bancaire et de protection de la vie privée des contribuables.",
+      "chapo": "Décision du Tribunal de l'UE portant sur un différend entre Meta et l'autorité européenne de protection des données.",
       "comp": "dpi",
       "impact": 2,
       "keep": true,
       "profils": [
         "etat"
       ],
-      "secteurs": []
+      "secteurs": [
+        "numerique"
+      ]
+    },
+    {
+      "titre": "La Commission publie les résumés des retours de consultation sur les règles des crypto-actifs",
+      "lien": "https://finance.ec.europa.eu/news/commission-publishes-summaries-consultation-feedback-crypto-asset-rules-2026-12-09_en",
+      "date": "2026-12-09T15:28:27.000Z",
+      "source": "Commission UE — Finance (FISMA)",
+      "srcType": "DG",
+      "resume": "The responses, from both stakeholders and the public, will feed into the EU’s future policy work on digital assets.",
+      "chapo": "La Commission européenne synthétise les contributions des parties prenantes et du public sur la régulation des actifs numériques pour orienter sa politique future.",
+      "comp": "dpi",
+      "impact": 1,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
+      "secteurs": [
+        "numerique"
+      ]
+    },
+    {
+      "titre": "La CNIL, Inria, le PEReN et l'ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d'IA",
+      "lien": "https://www.cnil.fr/fr/paname",
+      "date": "2026-12-08T12:00:00.000Z",
+      "source": "CNIL — données personnelles",
+      "srcType": "AAI",
+      "resume": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 ; ;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisa",
+      "chapo": "Publication d'un outil open source pour évaluer la confidentialité et la sécurité des modèles d'IA.",
+      "comp": "dpi",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
+      "secteurs": [
+        "numerique"
+      ]
+    },
+    {
+      "titre": "Rapport annuel 2026 de la Commission de contrôle des organismes de gestion des droits d'auteur",
+      "lien": "https://www.vie-publique.fr/rapport/305647-ccogda-rapport-2026-les-organismes-et-la-revolution-numerique?egn-publisher=dila_vp&amp;egn-name=informer_rss_rapports",
+      "date": "2026-12-02T23:00:00.000Z",
+      "source": "Vie-publique — rapports",
+      "srcType": "VP",
+      "resume": "",
+      "chapo": "Rapport annuel sur les enjeux numériques et la révolution technologique dans les organismes de gestion collective des droits.",
+      "comp": "dpi",
+      "impact": 1,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
+      "secteurs": [
+        "culture"
+      ]
     },
     {
       "titre": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
@@ -1104,7 +1064,7 @@
       "source": "CNIL — données personnelles",
       "srcType": "AAI",
       "resume": "Avec la publication du guide « ; ;IA en contexte de soins ; ;: accompagner le bon usage ; ;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifian",
-      "chapo": "Publication d'un guide conjoint CNIL-HAS sur l'encadrement de l'usage de l'IA dans les contextes de soins, notamment sur les données personnelles.",
+      "chapo": "Publication d'un guide conjoint CNIL-HAS sur l'usage de l'IA en contexte médical, encadrant la collecte et le traitement des données de santé.",
       "comp": "dpi",
       "impact": 2,
       "keep": true,
@@ -1112,31 +1072,35 @@
         "sante"
       ],
       "secteurs": [
-        "sante"
+        "sante",
+        "numerique"
       ]
     },
     {
-      "titre": "Conclusions de l'avocat général dans l'affaire C-865/24 P — Ordre néerlandais des avocats du barreau de Bruxelles et autres c. Conseil et C-866/24 P",
-      "lien": "https://curia.europa.eu/site/jcms/p1_1000089721",
-      "date": "2026-11-26T09:01:28.000Z",
-      "source": "Cour de justice de l'UE",
-      "srcType": "CJUE",
-      "resume": "div class=' ' Ordre néerlandais des avocats du barreau de Bruxelles and Others v Council and C-866/24 P Ordre des avocats à la cour de Paris and Others v Council br/ Politique étrangère et de sécurité commune br/ div class= p L’avocate géné",
-      "chapo": "Conclusions de l'avocat général à la Cour de justice de l'UE sur des affaires relatives aux ordres professionnels d'avocats.",
-      "comp": "dpi",
+      "titre": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
+      "lien": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&amp;egn-name=informer_rss_actualites",
+      "date": "2026-12-10T23:00:00.000Z",
+      "source": "Vie-publique — actualités",
+      "srcType": "VP",
+      "resume": "",
+      "chapo": "La Cour des comptes propose des réformes du livret de développement durable, instrument de politique publique et de transparence administrative.",
+      "comp": "dpg",
       "impact": 2,
       "keep": true,
-      "profils": [],
+      "profils": [
+        "etat",
+        "commune"
+      ],
       "secteurs": []
     },
     {
-      "titre": "Un accord majeur sur la mobilité militaire renforce la préparation défensive de l'UE",
+      "titre": "Accord historique sur la mobilité militaire renforçant la préparation défense de l'UE",
       "lien": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
       "date": "2026-12-09T23:00:00.000Z",
       "source": "Commission UE — Transports",
       "srcType": "DG",
       "resume": "p Europe's ability to deter aggression and respond to crises depends on timely and credible preparedness. The Commission welcomes the political agreement by the European Parliament and the Council on the Military Mobility Regulation. /p",
-      "chapo": "La Commission européenne et les États membres finalisent un accord sur la mobilité militaire pour améliorer la crédibilité défensive de l'Union.",
+      "chapo": "Accord UE sur la mobilité militaire transeuropéenne, facilitant les mouvements de troupes et matériel pour la défense collective.",
       "comp": "dpg",
       "impact": 2,
       "keep": true,
@@ -1154,21 +1118,23 @@
       "source": "Conseil d'État — analyses de jurisprudence",
       "srcType": "CE",
       "resume": "",
-      "chapo": "Recueil des analyses jurisprudentielles du Tribunal des conflits pour le mois de novembre 2026.",
+      "chapo": "Synthèse analytique des décisions du Tribunal des conflits du mois de novembre 2026 sur les contentieux de compétence administrative.",
       "comp": "dpg",
       "impact": 1,
       "keep": true,
-      "profils": [],
+      "profils": [
+        "etat"
+      ],
       "secteurs": []
     },
     {
-      "titre": "Analyses de jurisprudence du Conseil d'État du 16 au 30 novembre 2026",
+      "titre": "Analyses du Conseil d'État du 16 au 30 novembre 2026",
       "lien": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-30-novembre-2026",
       "date": "2026-12-08T00:00:00.000Z",
       "source": "Conseil d'État — analyses de jurisprudence",
       "srcType": "CE",
       "resume": "",
-      "chapo": "Synthèse périodique des décisions du Conseil d'État couvrant les contentieux administratifs généraux.",
+      "chapo": "Synthèse des analyses jurisprudentielles du Conseil d'État.",
       "comp": "dpg",
       "impact": 1,
       "keep": true,
@@ -1176,13 +1142,30 @@
       "secteurs": []
     },
     {
-      "titre": "Commission européenne accueille l'accord politique sur la modernisation des règles de sécurité routière et d'immatriculation des véhicules de l'UE",
+      "titre": "Conseil d'État : précisions sur les pouvoirs de la HATVP en matière de conflits d'intérêt",
+      "lien": "https://www.economie.gouv.fr/daj/par-deux-decisions-du-29-octobre-2026-le-conseil-detat-precise-loffice-de-la-haute-autorite-pour-la-transparence-de-la-vie-publique-hatvp-en",
+      "date": "2026-12-04T10:16:22.000Z",
+      "source": "DAJ Bercy — commande publique",
+      "srcType": "DAJ",
+      "resume": "Dans le cadre de deux recours contre trois délibérations de la Haute autorité pour la transparence de la vie publique (HATVP), l’assemblée du contentieux du Conseil d’État s’est, pour la première fois, prononcée sur le contrôle d’une déclar",
+      "chapo": "Le Conseil d'État clarife l'office de la Haute autorité pour la transparence de la vie publique dans le contrôle des conflits d'intérêt des agents publics.",
+      "comp": "dpg",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat",
+        "commune"
+      ],
+      "secteurs": []
+    },
+    {
+      "titre": "La Commission accueille l'accord politique sur la modernisation des règles de sécurité routière et d'immatriculation",
       "lien": "https://transport.ec.europa.eu/news-events/news/commission-welcomes-political-agreement-modernising-eus-road-safety-and-vehicle-registration-rules-2026-12-03_en",
       "date": "2026-12-02T23:00:00.000Z",
       "source": "Commission UE — Transports",
       "srcType": "DG",
       "resume": "p The European Commission welcomes the political agreement reached by the European Parliament and the Council of the EU on overhauling EU roadworthiness rules. /p",
-      "chapo": "Accord politique sur la réforme des règles européennes de sécurité routière et de registres d'immatriculation des véhicules.",
+      "chapo": "Accord politique sur la modernisation des règles européennes de sécurité routière et d'immatriculation des véhicules.",
       "comp": "dpg",
       "impact": 2,
       "keep": true,
@@ -1194,29 +1177,13 @@
       ]
     },
     {
-      "titre": "Audience publique du 4 décembre 2026 à 14 heures — N°s 501576 et 501588",
-      "lien": "http://www.conseil-etat.fr/decisions-de-justice/audiences-importantes/audience-publique-du-4-decembre-2026-a-14-heures",
-      "date": "2026-11-30T00:00:00.000Z",
-      "source": "Conseil d'État — prochaines audiences",
-      "srcType": "CE",
-      "resume": "N°s 501576 et 501588Rapporteur : M. Godmez Rapporteure publique : Mme DerouichLitiges :L’association « Les Amis des chemins de ronde du Finistère",
-      "chapo": "Audience publique au Conseil d'État portant sur un contentieux relatif à des chemins (titre incomplet dans la source).",
-      "comp": "dpg",
-      "impact": 1,
-      "keep": true,
-      "profils": [
-        "etat"
-      ],
-      "secteurs": []
-    },
-    {
       "titre": "Le tribunal administratif valide le déploiement de caméras aéroportées pour renforcer la sécurité à Mayotte",
       "lien": "http://mayotte.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/le-tribunal-administratif-valide-le-deploiement-de-cameras-aeroportees-pour-renforcer-la-securite-a-mayotte",
       "date": "2026-11-27T00:00:00.000Z",
       "source": "TA de Mayotte",
       "srcType": "TA",
       "resume": "",
-      "chapo": "Décision du tribunal administratif de Mayotte validant le déploiement de caméras aéroportées pour des objectifs de sécurité publique.",
+      "chapo": "Tribunal administratif valide les mesures de sécurité par caméras aéroportées décidées par l'administration à Mayotte.",
       "comp": "dpg",
       "impact": 2,
       "keep": true,
@@ -1226,31 +1193,13 @@
       "secteurs": []
     },
     {
-      "titre": "Crèche de la Nativité à Nomexy : les conditions du référé-suspension ne sont pas remplies",
-      "lien": "http://nancy.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/creche-de-la-nativite-a-nomexy-les-conditions-du-refere-suspension-ne-sont-pas-remplies",
-      "date": "2026-11-27T00:00:00.000Z",
-      "source": "TA de Nancy",
-      "srcType": "TA",
-      "resume": "",
-      "chapo": "Décision du tribunal administratif de Nancy rejetant une demande de suspension d'une fermeture de crèche.",
-      "comp": "dpg",
-      "impact": 1,
-      "keep": true,
-      "profils": [
-        "commune"
-      ],
-      "secteurs": [
-        "social"
-      ]
-    },
-    {
-      "titre": "Le tribunal administratif annule l'élection du président et du bureau du CESER de Guadeloupe",
+      "titre": "Annulation de l'élection du président et du bureau du CESER de Guadeloupe",
       "lien": "http://guadeloupe.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/le-tribunal-administratif-annule-l-election-du-president-et-du-bureau-du-ceser",
       "date": "2026-11-26T00:00:00.000Z",
       "source": "TA de Guadeloupe",
       "srcType": "TA",
       "resume": "",
-      "chapo": "Le tribunal administratif annule les résultats électoraux du CESER pour vice de procédure, statuant sur la régularité d'un acte administratif.",
+      "chapo": "Le tribunal administratif annule les résultats électoraux du CESER pour vice de procédure, donnant lieu à nouvelle élection.",
       "comp": "dpg",
       "impact": 2,
       "keep": true,
@@ -1260,33 +1209,38 @@
       "secteurs": []
     },
     {
-      "titre": "Suspension des délibérations municipales de Bayonne et Sare par le juge des référés (CAA Bordeaux)",
+      "titre": "Arrêt du Tribunal de l'UE en affaire T-151/24 : End the Cage Age contre Commission",
+      "lien": "https://curia.europa.eu/site/jcms/p1_1000089615",
+      "date": "2026-11-25T08:47:53.000Z",
+      "source": "Cour de justice de l'UE",
+      "srcType": "CJUE",
+      "resume": "div class=' ' End the Cage Age/Commission br/ Droit institutionnel br/ div class= p Initiative citoyenne européenne « End the Cage Age » : en l’absence d’un calendrier mis à jour, le Tribunal constate une carence de la Commission dans le su",
+      "chapo": "Le Tribunal statue sur l'initiative citoyenne européenne « End the Cage Age » contestant une position de la Commission.",
+      "comp": "dpg",
+      "impact": 2,
+      "keep": true,
+      "profils": [
+        "etat"
+      ],
+      "secteurs": [
+        "agriculture"
+      ]
+    },
+    {
+      "titre": "CAA Bordeaux — Suspension des délibérations municipales de Bayonne et Sare",
       "lien": "http://bordeaux.cour-administrative-appel.fr/decisions-de-justice/dernieres-decisions/le-juge-des-referes-de-la-cour-confirme-la-suspension-des-deliberations-des-conseils-municipaux-de-bayonne-et-de-sare-en-ce-qu-elles-reconnaissent",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "CAA de Bordeaux",
       "srcType": "CAA",
       "resume": "",
-      "chapo": "Le juge des référés annule les délibérations de deux conseils municipaux pour excès de pouvoir ou violation de procédure.",
+      "chapo": "Le juge des référés confirme la suspension de délibérations municipales reconnaissant une mesure contestée.",
       "comp": "dpg",
       "impact": 2,
       "keep": true,
       "profils": [
-        "commune"
+        "commune",
+        "etat"
       ],
-      "secteurs": []
-    },
-    {
-      "titre": "Analyses du Conseil d'État du 1er au 15 novembre 2026",
-      "lien": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-novembre-2026",
-      "date": "2026-11-24T00:00:00.000Z",
-      "source": "Conseil d'État — analyses de jurisprudence",
-      "srcType": "CE",
-      "resume": "",
-      "chapo": "Synthèse périodique des jurisprudences notables du Conseil d'État sur la période considérée.",
-      "comp": "dpg",
-      "impact": 1,
-      "keep": true,
-      "profils": [],
       "secteurs": []
     }
   ]
